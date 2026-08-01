@@ -1,0 +1,17 @@
+.env
+*.db
+*.sqlite
+__pycache__/
+*.pyc
+*.tmp
+*_staging/
+scratch/
+logs/
+measurement_log.txt
+QUARANTINE.md
+# raw / unmasked working data must never be committed; only the curated
+# files under data/ are intended for publication.
+/*.csv
+run_log.csv
+ph_vm_msmts_fetch/
+msmts/
