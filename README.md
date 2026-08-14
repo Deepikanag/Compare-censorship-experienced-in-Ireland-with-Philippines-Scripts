@@ -22,6 +22,7 @@ OONI Probe itself uses by default (confirmed against OONI's check-in API).
 | `run_and_log_remote.py` | Same as above, but runs the measurement on a remote vantage over SSH (used for the Philippines-side datacentre VM). Checks the remote resolver configuration before running and aborts if it looks wrong. |
 | `throttled_remote_run.py` | A batched/rate-limited variant of the remote runner, for large lists on a vantage whose resolver can't handle a large burst of queries at once. |
 | `ntc_sites_daily.py` | Runs a fixed list of Philippines NTC-flagged sites once a day (intended for a cron job) and appends the result to a running time-series file, to distinguish a persistent block from a one-off failure. |
+| `ooni_explorer_residential_compare.csv` | Aggregate OONI archive counts for the 24 NTC-listed sites across four Philippine consumer networks, in two windows. Its companion `ooni_control_baseline_compare.csv` holds the matched apolitical control set on the same networks and windows. |
 
 ## How the input lists are built
 
