@@ -67,11 +67,13 @@ draws on, so the results can be checked independently:
 ### A note on IP addresses
 
 Resolver addresses that identify a private subscriber connection (the home,
-mobile and public-Wi-Fi vantages) have been replaced with RFC1918 documentation
+mobile and public-Wi-Fi vantages) have been replaced with RFC1918 private
 addresses (`10.0.0.0`, `10.0.0.1`, `10.0.0.2`) in `ie_measurements_tidy.csv`.
 Addresses that are part of the reported findings (DNS-hijack redirect targets in
 the `signal` column) and infrastructure that is disclosed in the dissertation
-itself (the datacentre-vantage resolver `202.57.32.1` and the surveyed PLDT
-resolver `119.93.198.69`) are retained unchanged. Raw OONI measurement archives
+itself (the datacentre-vantage resolver `202.57.32.1`, the academic-network
+resolver `134.226.251.229`, which serves an institution rather than a
+subscriber line, and the surveyed PLDT resolver `119.93.198.69`) are retained
+unchanged. Raw OONI measurement archives
 and per-run operational logs are not published; they are held with the
 dissertation materials.
